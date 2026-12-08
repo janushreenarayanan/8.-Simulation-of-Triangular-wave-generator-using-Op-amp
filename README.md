@@ -16,9 +16,10 @@ To Simulate Triangular-wave-generator using Op-amp
  
 
   **CIRCUIT DIAGRAM**
-
+https://github.com/janushreenarayanan/9.-Design-and-Implementation-of-Astable-and-Monostable-Multivibrator
 
   **Output waveform**
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/3a462d6c-124e-459e-ac09-332191369404" />
 
 
 
